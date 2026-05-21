@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="حسن المصمم - مصمم جرافيك محترف، تصاميم هويات بصرية، سوشيال ميديا، إعلانات حديثة. اطلب تصميمك الآن عبر واتساب.">
+<title>حسن المصمم | جرافيك ديزاينر - هويات بصرية وتصاميم احترافية</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+/* =========================
+   Reset & Base - متجاوب بالكامل
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: #0a0a0a;
+    color: #fff;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+/* Custom scroll */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #1a1a1a;
+}
+::-webkit-scrollbar-thumb {
+    background: #f5a623;
+    border-radius: 20px;
+}
+
+/* container مرن */
+.container {
+    width: 92%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 12px;
+}
+
+/* =========================
+   Language Switch - متجاوب
+========================= */
+.language-switch {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1000;
+}
+.language-switch button {
+    background: linear-gradient(135deg, #f5a623, #ff8c42);
+    color: #111;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 800;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(245,166,35,0.3);
+    backdrop-filter: blur(5px);
+}
+.language-switch button:hover {
+    transform: scale(1.05);
+    background: #ffb347;
+}
+
+/* =========================
+   Navbar - متجاوب تمامًا
+========================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    flex-wrap: wrap;
+    gap: 18px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.logo-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #f5a623, #e07c1f);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 26px;
+    color: #111;
+    box-shadow: 0 8px 20px rgba(245,166,35,0.4);
+}
+.logo-text h2 {
+    font-size: 1.6rem;
+    letter-spacing: -0.5px;
+}
+.logo-text span {
+    color: #f5a623;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+.nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+    font-weight: 600;
+    font-size: 1rem;
+}
+.nav-links a:hover {
+    color: #f5a623;
+}
+.btn-outline {
+    border: 1px solid #f5a623;
+    padding: 8px 22px;
+    border-radius: 40px;
+    color: #f5a623;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s;
+    background: transparent;
+}
+.btn-outline:hover {
+    background: #f5a623;
+    color: #111;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   Hero - responsive
+========================= */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 70px 0 60px;
+}
+.hero-content {
+    flex: 1.2;
+}
+.hero-badge {
+    background: rgba(245,166,35,0.12);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 20px;
+    border-radius: 60px;
+    color: #f5a623;
+    margin-bottom: 25px;
+    font-weight: 500;
+    backdrop-filter: blur(4px);
+}
+.hero-content h1 {
+    font-size: clamp(2.2rem, 6vw, 3.8rem);
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+.hero-content span {
+    color: #f5a623;
+}
+.hero-content p {
+    color: #c0c0c0;
+    line-height: 1.8;
+    max-width: 550px;
+    margin-bottom: 30px;
+    font-size: 1rem;
+}
+.hero-stats {
+    display: flex;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+.stat-number {
+    font-size: 2.2rem;
+    color: #f5a623;
+    font-weight: 800;
+}
+.hero-stats div span {
+    font-size: 0.85rem;
+    color: #aaa;
+}
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #f5a623, #ff8c42);
+    color: #111;
+    padding: 14px 32px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 800;
+    transition: all 0.3s;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(245,166,35,0.35);
+}
+.btn-primary:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(245,166,35,0.5);
+}
+.hero-image {
+    flex: 0.9;
+    text-align: center;
+    background: linear-gradient(145deg, #121212, #0a0a0a);
+    padding: 25px;
+    border-radius: 40px;
+    border: 1px solid rgba(245,166,35,0.2);
+    transition: 0.3s;
+}
+.hero-image img {
+    width: 100%;
+    max-width: 320px;
+    border-radius: 28px;
+    transition: 0.4s;
+}
+.hero-image img:hover {
+    transform: scale(1.02);
+}
+
+/* =========================
+   Sections headers
+========================= */
+.section-header {
+    text-align: center;
+    margin-bottom: 55px;
+}
+.section-header h2 {
+    font-size: clamp(1.8rem, 5vw, 2.8rem);
+    margin-bottom: 12px;
+    position: relative;
+    display: inline-block;
+}
+.section-header h2:after {
+    content: '';
+    width: 70px;
+    height: 4px;
+    background: #f5a623;
+    display: block;
+    margin: 12px auto 0;
+    border-radius: 8px;
+}
+.section-header p {
+    color: #aaa;
+    font-size: 1rem;
+}
+
+/* =========================
+   Services - شبكة مرنة
+========================= */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    margin-bottom: 90px;
+}
+.service-card {
+    background: #131313;
+    padding: 38px 20px;
+    border-radius: 32px;
+    text-align: center;
+    transition: all 0.3s;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+.service-card:hover {
+    transform: translateY(-10px);
+    border-color: #f5a623;
+    background: #191919;
+}
+.service-icon {
+    font-size: 52px;
+    color: #f5a623;
+    margin-bottom: 20px;
+}
+.service-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+}
+
+/* =========================
+   Portfolio Gallery - عرض كامل مع hover تأثيرات
+========================= */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 32px;
+    margin-bottom: 90px;
+}
+.portfolio-item {
+    background: #111;
+    border-radius: 28px;
+    overflow: hidden;
+    transition: all 0.35s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+    border: 1px solid rgba(255,255,255,0.06);
+    position: relative;
+}
+.portfolio-item:hover {
+    transform: translateY(-12px);
+    border-color: #f5a623;
+    box-shadow: 0 25px 40px rgba(0,0,0,0.6), 0 0 0 2px rgba(245,166,35,0.2);
+}
+.portfolio-img-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+.portfolio-img-wrapper img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    display: block;
+}
+.portfolio-item:hover .portfolio-img-wrapper img {
+    transform: scale(1.08);
+}
+.portfolio-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.85), transparent);
+    padding: 20px;
+    opacity: 0;
+    transition: 0.4s;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    pointer-events: none;
+}
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1;
+}
+.portfolio-overlay span {
+    color: #f5a623;
+    font-weight: 600;
+    font-size: 0.9rem;
+    background: rgba(0,0,0,0.7);
+    padding: 5px 14px;
+    border-radius: 50px;
+}
+.portfolio-info {
+    padding: 22px 20px 24px;
+}
+.portfolio-info h4 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+    color: #f5a623;
+}
+.portfolio-info p {
+    color: #bbb;
+    line-height: 1.55;
+    font-size: 0.95rem;
+}
+
+/* =========================
+   Contact form - انيق وسهل
+========================= */
+.contact {
+    background: #121212;
+    padding: 50px 45px;
+    border-radius: 48px;
+    margin-bottom: 60px;
+    border: 1px solid rgba(245,166,35,0.2);
+    transition: 0.3s;
+}
+.contact h3 {
+    margin-bottom: 28px;
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.contact h3 i {
+    color: #f5a623;
+    font-size: 2rem;
+}
+.design-form input,
+.design-form textarea {
+    width: 100%;
+    margin-bottom: 22px;
+    padding: 16px 22px;
+    border-radius: 60px;
+    border: none;
+    background: #1e1e1e;
+    color: #fff;
+    font-family: 'Cairo', sans-serif;
+    font-size: 1rem;
+    transition: 0.2s;
+}
+.design-form textarea {
+    border-radius: 30px;
+    resize: vertical;
+}
+.design-form input:focus,
+.design-form textarea:focus {
+    outline: none;
+    background: #2a2a2a;
+    box-shadow: 0 0 0 2px #f5a623;
+}
+.design-form button {
+    width: 100%;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* =========================
+   Social Media Section - روابط جديدة
+========================= */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    margin: 35px 0 25px;
+    flex-wrap: wrap;
+}
+.social-icon {
+    background: #181818;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: #fff;
+    transition: 0.3s;
+    border: 1px solid rgba(245,166,35,0.3);
+    text-decoration: none;
+}
+.social-icon:hover {
+    transform: translateY(-8px);
+    background: #f5a623;
+    color: #111;
+    border-color: #f5a623;
+}
+footer {
+    padding: 30px 0 40px;
+    text-align: center;
+    color: #888;
+    border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+/* =========================
+   Responsive extra
+========================= */
+@media (max-width: 900px) {
+    .navbar {
+        justify-content: center;
+    }
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .hero-stats {
+        justify-content: center;
+    }
+    .portfolio-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 25px;
+    }
+    .contact {
+        padding: 35px 25px;
+    }
+}
+@media (max-width: 550px) {
+    .nav-links {
+        gap: 18px;
+        justify-content: center;
+    }
+    .hero-stats {
+        gap: 25px;
+    }
+    .portfolio-info h4 {
+        font-size: 1.3rem;
+    }
+    .social-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+    }
+    .btn-primary {
+        padding: 12px 24px;
+    }
+}
+
+/* Animations */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.service-card, .portfolio-item {
+    animation: fadeUp 0.5s ease forwards;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="language-switch">
+    <button id="langToggle" aria-label="تبديل اللغة">🇸🇪 عربي | EN</button>
+</div>
+
+<div class="container">
+
+    <!-- Navbar محسنة -->
+    <nav class="navbar">
+        <div class="logo">
+            <div class="logo-icon">ح</div>
+            <div class="logo-text">
+                <h2>حسن المصمم</h2>
+                <span>حلول بصرية</span>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#services">الخدمات</a></li>
+            <li><a href="#portfolio">معرض الأعمال</a></li>
+            <li><a href="#contact">تواصل</a></li>
+        </ul>
+        <a href="#contact" class="btn-outline"><i class="fas fa-pen-ruler"></i> طلب تصميم</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-star-of-life"></i> مصمم جرافيك محترف
+            </div>
+            <h1>
+                حسن بابكر<br>
+                <span>إبداع بصري</span><br>
+                يروي قصتك
+            </h1>
+            <p>
+                أبتكر هويات بصرية، تصاميم سوشيال ميديا، وإعلانات عصرية تعكس رؤية علامتك التجارية باحترافية وإتقان.
+            </p>
+            <div class="hero-stats">
+                <div><div class="stat-number">3+</div><span>سنوات خبرة</span></div>
+                <div><div class="stat-number">220+</div><span>مشروع ناجح</span></div>
+                <div><div class="stat-number">40+</div><span>عميل موثوق</span></div>
+            </div>
+            <a href="#contact" class="btn-primary">
+                <i class="fab fa-whatsapp"></i> اطلب تصميمك الآن
+            </a>
+        </div>
+        <div class="hero-image">
+            <img src="ابو علي.JPG" alt="حسن المصمم">
+        </div>
+    </section>
+
+    <!-- Services section -->
+    <section id="services">
+        <div class="section-header">
+            <h2>خدماتي الإبداعية</h2>
+            <p>حلول مصممة خصيصاً لنجاح مشروعك</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card"><div class="service-icon"><i class="fas fa-palette"></i></div><h3>هوية بصرية</h3><p>شعارات وهويات متكاملة تعبر عن جوهر علامتك.</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-chart-simple"></i></div><h3>سوشيال ميديا</h3><p>تصاميم تفاعلية وحديثة تزيد الوصول والمشاركة.</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-print"></i></div><h3>مطبوعات</h3><p>بروشورات، بوسترات، فولدرات بجودة فائقة.</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-laptop-code"></i></div><h3>تصاميم رقمية</h3><p>واجهات مواقع وتطبيقات أنيقة وسهلة الاستخدام.</p></div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery - كامل مع hover effect و overlay -->
+    <section id="portfolio">
+        <div class="section-header">
+            <h2>معرض الأعمال</h2>
+            <p>إبداعاتي الأخيرة - كل تصميم يحمل قصة</p>
+        </div>
+        <div class="portfolio-grid">
+            
+            <div class="portfolio-item">
+                <div class="portfolio-img-wrapper">
+                    <img src="إعلان توظيف.jpg" alt="إعلان توظيف">
+                    <div class="portfolio-overlay"><span>📌 بوست احترافي</span></div>
+                </div>
+                <div class="portfolio-info"><h4>إعلان توظيف</h4><p>بوستر وظائف لشركة النافذة العقارية - كسلا، تصميم عصري يجذب الكفاءات.</p></div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-img-wrapper">
+                    <img src="انفوجرافك.jpg" alt="انفوجرافيك تأمين">
+                    <div class="portfolio-overlay"><span>📊 انفوجرافيك مميز</span></div>
+                </div>
+                <div class="portfolio-info"><h4>بوستر انفوجرافيك</h4><p>تصميم معلوماتي لصالح شركة افريكان للتأمين بأسلوب بصري سلس.</p></div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-img-wrapper">
+                    <img src="إعلان تأميني.jpg" alt="إعلان تأميني">
+                    <div class="portfolio-overlay"><span>💰 دفع أقساط</span></div>
+                </div>
+                <div class="portfolio-info"><h4>بوستر اعلاني تأميني</h4><p>يوضح دفع الأقساط عن طريق الحاسبة الإلكترونية لشركة افريكان للتأمين.</p></div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-img-wrapper">
+                    <img src="شعار لمحلات عطور.png" alt="شعار عطور">
+                    <div class="portfolio-overlay"><span>🏷️ هوية عطرية</span></div>
+                </div>
+                <div class="portfolio-info"><h4>شعار محلات عطور</h4><p>تصميم شعار فاخر لمحلات مودة للعطور يعبر عن الأناقة.</p></div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-img-wrapper">
+                    <img src="شعار متجر إلكتروني.jpg" alt="شعار متجر إلكتروني">
+                    <div class="portfolio-overlay"><span>🛒 هوية رقمية</span></div>
+                </div>
+                <div class="portfolio-info"><h4>شعار متجر إلكتروني</h4><p>شعار عصري لمتجر sony بأسلوب تقني وجذاب.</p></div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-img-wrapper">
+                    <img src="غلاف فيسبوك.jpg" alt="غلاف فيسبوك">
+                    <div class="portfolio-overlay"><span>📱 غلاف تفاعلي</span></div>
+                </div>
+                <div class="portfolio-info"><h4>غلاف فيسبوك</h4><p>تصميم إبداعي بطابع جذاب لمتجر الكتروني، يبرز الهوية.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact + WhatsApp -->
+    <section class="contact" id="contact">
+        <h3><i class="fab fa-whatsapp"></i> اطلب تصميمك المخصص</h3>
+        <form class="design-form" id="designRequestForm">
+            <input type="text" id="designerName" placeholder="الاسم الكامل" required>
+            <textarea rows="5" id="projectDetails" placeholder="اكتب تفاصيل مشروعك: نوع التصميم، الألوان المفضلة، الفكرة .." required></textarea>
+            <button type="submit" class="btn-primary"><i class="fab fa-whatsapp"></i> إرسال عبر واتساب</button>
+        </form>
+        <p style="margin-top: 20px; font-size: 0.85rem; text-align: center; color:#aaa;">📢 سأتواصل معك خلال ساعات لبدء تنفيذ فكرتك</p>
+    </section>
+
+    <!-- Social Media Section (فيسبوك، تيك توك، تلغرام، انستغرام) -->
+    <div class="social-links">
+        <a href="https://facebook.com" target="_blank" class="social-icon" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="انستغرام"><i class="fab fa-instagram"></i></a>
+        <a href="https://telegram.org" target="_blank" class="social-icon" aria-label="تلغرام"><i class="fab fa-telegram-plane"></i></a>
+        <a href="https://tiktok.com" target="_blank" class="social-icon" aria-label="تيك توك"><i class="fab fa-tiktok"></i></a>
+    </div>
+
+    <footer>
+        © 2026 حسن المصمم - جميع الحقوق محفوظة | تصميم جرافيك بلمسة احترافية
+    </footer>
+</div>
+
+<script>
+    // WhatsApp number
+    const WHATSAPP_NUMBER = "249962779600";
+
+    // form submission
+    const contactForm = document.getElementById('designRequestForm');
+    function handleFormSubmit(e) {
+        e.preventDefault();
+        const name = document.getElementById('designerName').value.trim();
+        const details = document.getElementById('projectDetails').value.trim();
+        const lang = document.documentElement.lang === 'ar' ? 'ar' : 'en';
+        const alertMsg = lang === 'ar' ? '❌ يرجى تعبئة الاسم وتفاصيل المشروع.' : '❌ Please fill in both fields.';
+        if(name === "" || details === "") {
+            alert(alertMsg);
+            return;
+        }
+        const arabicMsg = `📢 *طلب تصميم جديد من الموقع* \n\nالعميل: ${name}\n\n📌 *تفاصيل المشروع:* \n${details}\n\n⏳ نرجو تحديد التكلفة والمدة. شكراً`;
+        const englishMsg = `📢 *New Design Request* \n\nClient: ${name}\n\n📌 *Project Details:*\n${details}\n\n⏳ Please provide price & timeline. Thank you!`;
+        const finalMsg = lang === 'ar' ? arabicMsg : englishMsg;
+        const waLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(finalMsg)}`;
+        window.open(waLink, '_blank');
+    }
+    if(contactForm) contactForm.addEventListener('submit', handleFormSubmit);
+
+    // language toggling fully dynamic for all texts including social hover & portfolio
+    let currentLang = "ar";
+
+    const translations = {
+        en: {
+            logoSub: "Visual Solutions",
+            navHome: "Home", navServices: "Services", navPortfolio: "Portfolio", navContact: "Contact", navBtn: "Request Design",
+            heroBadge: "Professional Graphic Designer",
+            heroTitle1: "Hassan Babiker", heroSpan: "Visual Creativity", heroTitle2: "Tells Your Story",
+            heroDesc: "I craft visual identities, social media designs, and modern ads that reflect your brand vision with professionalism.",
+            statYears: "Years Exp", statProjects: "Projects", statClients: "Clients",
+            heroBtn: "Request Your Design Now",
+            servicesTitle: "My Creative Services", servicesSub: "Tailored design solutions for your success",
+            svc1: "Visual Identity", svc1d: "Logos and full identity systems.", svc2: "Social Media", svc2d: "Modern interactive designs.", svc3: "Print", svc3d: "Brochures & posters high quality.", svc4: "UI/UX", svc4d: "Modern app and web interfaces.",
+            portTitle: "Portfolio Gallery", portSub: "Latest creations - each design tells a story",
+            port1t: "Recruitment Ad", port1d: "Job poster for Al-Nafitha Real Estate.",
+            port2t: "Infographic Poster", port2d: "Informative design for African Insurance.",
+            port3t: "Insurance Promo", port3d: "Digital payment installment poster.",
+            port4t: "Perfume Logo", port4d: "Elegant identity for Mawada Perfumes.",
+            port5t: "E-store Logo", port5d: "Modern tech logo for Sony store.",
+            port6t: "Facebook Cover", port6d: "Creative cover for online store.",
+            contactTitle: "Request Custom Design", namePlace: "Full Name", msgPlace: "Describe your project: design type, colors, idea...", btnContact: "Send via WhatsApp", footerTxt: "© 2026 Hassan Designer - All rights reserved | Professional Graphic Design"
+        },
+        ar: {
+            logoSub: "حلول بصرية",
+            navHome: "الرئيسية", navServices: "الخدمات", navPortfolio: "معرض الأعمال", navContact: "تواصل", navBtn: "طلب تصميم",
+            heroBadge: "مصمم جرافيك محترف",
+            heroTitle1: "حسن بابكر", heroSpan: "إبداع بصري", heroTitle2: "يروي قصتك",
+            heroDesc: "أبتكر هويات بصرية، تصاميم سوشيال ميديا، وإعلانات عصرية تعكس رؤية علامتك التجارية باحترافية وإتقان.",
+            statYears: "سنوات خبرة", statProjects: "مشروع ناجح", statClients: "عميل موثوق",
+            heroBtn: "اطلب تصميمك الآن",
+            servicesTitle: "خدماتي الإبداعية", servicesSub: "حلول مصممة خصيصاً لنجاح مشروعك",
+            svc1: "هوية بصرية", svc1d: "شعارات وهوية متكاملة.", svc2: "سوشيال ميديا", svc2d: "تصاميم تفاعلية حديثة.", svc3: "مطبوعات", svc3d: "بروشورات وبوسترات فاخرة.", svc4: "واجهات رقمية", svc4d: "تصاميم تطبيقات ومواقع أنيقة.",
+            portTitle: "معرض الأعمال", portSub: "إبداعاتي الأخيرة - كل تصميم يحمل قصة",
+            port1t: "إعلان توظيف", port1d: "بوستر وظائف لشركة النافذة العقارية - كسلا، تصميم عصري.",
+            port2t: "بوستر انفوجرافيك", port2d: "تصميم معلوماتي لصالح شركة افريكان للتأمين بأسلوب بصري سلس.",
+            port3t: "بوستر اعلاني تأميني", port3d: "يوضح دفع الأقساط عن طريق الحاسبة الإلكترونية.",
+            port4t: "شعار محلات عطور", port4d: "تصميم شعار فاخر لمحلات مودة للعطور.",
+            port5t: "شعار متجر إلكتروني", port5d: "شعار عصري لمتجر sony بأسلوب تقني.",
+            port6t: "غلاف فيسبوك", port6d: "تصميم إبداعي بطابع جذاب لمتجر الكتروني.",
+            contactTitle: "اطلب تصميمك المخصص", namePlace: "الاسم الكامل", msgPlace: "اكتب تفاصيل مشروعك: نوع التصميم، الألوان المفضلة، الفكرة ..", btnContact: "إرسال عبر واتساب", footerTxt: "© 2026 حسن المصمم - جميع الحقوق محفوظة | تصميم جرافيك بلمسة احترافية"
+        }
+    };
+
+    function updateUILanguage(lang) {
+        const t = translations[lang];
+        document.querySelector('.logo-text span').innerText = t.logoSub;
+        const navLinks = document.querySelectorAll('.nav-links li a');
+        navLinks[0].innerText = t.navHome;
+        navLinks[1].innerText = t.navServices;
+        navLinks[2].innerText = t.navPortfolio;
+        navLinks[3].innerText = t.navContact;
+        document.querySelector('.btn-outline').innerHTML = `<i class="fas fa-pen-ruler"></i> ${t.navBtn}`;
+        document.querySelector('.hero-badge').innerHTML = `<i class="fas fa-star-of-life"></i> ${t.heroBadge}`;
+        document.querySelector('.hero-content h1').innerHTML = `${t.heroTitle1}<br><span>${t.heroSpan}</span><br>${t.heroTitle2}`;
+        document.querySelector('.hero-content p').innerText = t.heroDesc;
+        const statsSpans = document.querySelectorAll('.hero-stats div span');
+        if(statsSpans.length >= 3) {
+            statsSpans[0].innerText = t.statYears;
+            statsSpans[1].innerText = t.statProjects;
+            statsSpans[2].innerText = t.statClients;
+        }
+        document.querySelector('.hero .btn-primary').innerHTML = `<i class="fab fa-whatsapp"></i> ${t.heroBtn}`;
+        document.querySelector('#services .section-header h2').innerText = t.servicesTitle;
+        document.querySelector('#services .section-header p').innerText = t.servicesSub;
+        const svcTitles = document.querySelectorAll('.service-card h3');
+        const svcDesc = document.querySelectorAll('.service-card p');
+        svcTitles[0].innerText = t.svc1; svcDesc[0].innerText = t.svc1d;
+        svcTitles[1].innerText = t.svc2; svcDesc[1].innerText = t.svc2d;
+        svcTitles[2].innerText = t.svc3; svcDesc[2].innerText = t.svc3d;
+        svcTitles[3].innerText = t.svc4; svcDesc[3].innerText = t.svc4d;
+        document.querySelector('#portfolio .section-header h2').innerText = t.portTitle;
+        document.querySelector('#portfolio .section-header p').innerText = t.portSub;
+        const portTitles = document.querySelectorAll('.portfolio-info h4');
+        const portDetails = document.querySelectorAll('.portfolio-info p');
+        portTitles[0].innerText = t.port1t; portDetails[0].innerText = t.port1d;
+        portTitles[1].innerText = t.port2t; portDetails[1].innerText = t.port2d;
+        portTitles[2].innerText = t.port3t; portDetails[2].innerText = t.port3d;
+        portTitles[3].innerText = t.port4t; portDetails[3].innerText = t.port4d;
+        portTitles[4].innerText = t.port5t; portDetails[4].innerText = t.port5d;
+        portTitles[5].innerText = t.port6t; portDetails[5].innerText = t.port6d;
+        document.querySelector('.contact h3').innerHTML = `<i class="fab fa-whatsapp"></i> ${t.contactTitle}`;
+        document.getElementById('designerName').placeholder = t.namePlace;
+        document.getElementById('projectDetails').placeholder = t.msgPlace;
+        document.querySelector('.contact .btn-primary').innerHTML = `<i class="fab fa-whatsapp"></i> ${t.btnContact}`;
+        document.querySelector('footer').innerText = t.footerTxt;
+    }
+
+    document.getElementById('langToggle').addEventListener('click', () => {
+        if (currentLang === 'ar') {
+            currentLang = 'en';
+            document.documentElement.lang = 'en';
+            document.documentElement.dir = 'ltr';
+            updateUILanguage('en');
+        } else {
+            currentLang = 'ar';
+            document.documentElement.lang = 'ar';
+            document.documentElement.dir = 'rtl';
+            updateUILanguage('ar');
+        }
+    });
+
+    // smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const targetId = this.getAttribute('href');
+            if(targetId === "#") return;
+            const targetEl = document.querySelector(targetId);
+            if(targetEl) {
+                e.preventDefault();
+                targetEl.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
